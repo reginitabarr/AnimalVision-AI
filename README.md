@@ -89,3 +89,9 @@ Se utilizaron herramientas de inteligencia artificial generativa como apoyo para
 ## 10. Licencia
 
 Este proyecto se distribuye bajo la licencia MIT. Consultar el archivo [LICENSE](LICENSE).
+
+## video. demo
+
+[Ver demostración de AnimalVision AI](https://drive.google.com/file/d/1xPSmDJ6MMPqXT0DxcBPc0x9InPwBMNXE/view?usp=sharing)
+
+
