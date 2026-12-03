@@ -1,0 +1,51 @@
+Imagen,Clase real,Predicción,Confianza (%),Correcta
+mariposa-monarca-600x450.jpg,Butterfly,Butterfly,99.9,True
+Lime-butterfly-Papilio-demoleus-feeding-on-flower.webp,Butterfly,Butterfly,99.98,True
+borboleta_azul_edit.webp,Butterfly,Butterfly,99.87,True
+e28580b62a29763c3ee9135d3d184aca.jpg,Butterfly,Butterfly,100.0,True
+images.jpg,Butterfly,Butterfly,99.97,True
+gettyimages-83454800-crop.webp,Cat,Cat,99.89,True
+WhatsApp Image 2026-12-02 at .jpeg,Cat,Dog,66.84,False
+WhatsApp Image 2026-12-02 at 23.00..jpeg,Cat,Cat,35.24,True
+WhatsApp Image 2026-12-02 at 23.00.20.jpeg,Cat,Cat,98.06,True
+WhatsApp Image 2026-12-02 at 23.00.2.jpeg,Cat,Cat,99.24,True
+Chickens-Rooster-Flock-Grass.jpeg,Chicken,Chicken,99.89,True
+3-2.png,Chicken,Chicken,99.9,True
+Male_and_female_chicken_sitting_together.jpg,Chicken,Chicken,100.0,True
+Coq_orpington_fauve.JPG,Chicken,Chicken,99.96,True
+istockphoto-831791190-612x612.jpg,Chicken,Chicken,99.99,True
+WhatsApp Image 2026-12-02 at 23.15..jpeg,Cow,Cow,99.99,True
+WhatsApp Image 2026-12-02 at 23.15.21.jpeg,Cow,Cow,100.0,True
+WhatsApp Image 2026-12-02 at 23.15.jpeg,Cow,Cow,98.52,True
+WhatsApp Image 2026-12-02 at 23.1.jpeg,Cow,Horse,51.76,False
+WhatsApp Image 2026-12-02 at 23.15.2.jpeg,Cow,Cow,100.0,True
+images (1).jpg,Dog,Dog,99.97,True
+Golden_puppy_sitting.webp,Dog,Dog,99.67,True
+e24bfbd855cda99e303975f2bd2a1bf43079b320-800x600 (1).webp,Dog,Dog,99.98,True
+Huskiesatrest.jpg,Dog,Dog,89.85,True
+labradoodle-dog-stick-running-grass.webp,Dog,Dog,83.52,True
+African_Bush_Elephant.jpg,Elephant,Elephant,99.98,True
+TVR7E3Kuzg2iRhKkjZPeWk.jpg,Elephant,Elephant,99.88,True
+African-savanna-elephant-Botswana.webp,Elephant,Elephant,99.99,True
+178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg,Elephant,Elephant,99.98,True
+images (2).jpg,Elephant,Elephant,99.92,True
+images (4).jpg,Horse,Horse,100.0,True
+images (3).jpg,Horse,Horse,99.76,True
+images (7).jpg,Horse,Horse,100.0,True
+images (5).jpg,Horse,Horse,99.99,True
+images (6).jpg,Horse,Horse,58.88,True
+images (8).jpg,Sheep,Sheep,99.98,True
+images (9).jpg,Sheep,Sheep,89.66,True
+images (10).jpg,Sheep,Sheep,99.93,True
+images (12).jpg,Sheep,Sheep,99.8,True
+images (11).jpg,Sheep,Sheep,99.97,True
+images (14).jpg,Spider,Spider,99.9,True
+images (13).jpg,Spider,Spider,99.88,True
+images (15).jpg,Spider,Spider,99.41,True
+images (17).jpg,Spider,Spider,99.87,True
+images (16).jpg,Spider,Spider,99.99,True
+images (19).jpg,Squirrel,Squirrel,99.99,True
+images (21).jpg,Squirrel,Squirrel,99.97,True
+images (18).jpg,Squirrel,Squirrel,99.99,True
+images (22).jpg,Squirrel,Squirrel,99.99,True
+images (20).jpg,Squirrel,Squirrel,95.93,True
