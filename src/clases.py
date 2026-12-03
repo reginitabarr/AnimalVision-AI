@@ -1,0 +1,12 @@
+NOMBRES_CLASES = [
+    "Butterfly",
+    "Cat",
+    "Chicken",
+    "Cow",
+    "Dog",
+    "Elephant",
+    "Horse",
+    "Sheep",
+    "Spider",
+    "Squirrel"
+]
