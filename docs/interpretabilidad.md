@@ -24,4 +24,4 @@ Grad-CAM proporciona una explicación visual aproximada de las activaciones rela
 
 La imagen generada se encuentra en:
 
-`docs/figuras/gradcam_vaca.png`
+docs/gradcam_vaca.png
