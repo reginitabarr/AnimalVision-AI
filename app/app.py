@@ -31,10 +31,14 @@ modelo.classifier[1] = nn.Linear(
     num_caracteristicas, len(NOMBRES_CLASES)
 )
 
-# Cargar pesos entrenados
+from pathlib import Path
+
+RUTA_MODELO = Path(__file__).resolve().parent / "mejor_mobilenet.pth"
+
 estado = torch.load(
-    "mejor_mobilenet.pth",
+    RUTA_MODELO,
     map_location=DISPOSITIVO
+)
 )
 modelo.load_state_dict(estado)
 modelo.to(DISPOSITIVO)
