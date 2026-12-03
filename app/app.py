@@ -39,7 +39,7 @@ estado = torch.load(
     RUTA_MODELO,
     map_location=DISPOSITIVO
 )
-)
+
 modelo.load_state_dict(estado)
 modelo.to(DISPOSITIVO)
 modelo.eval()
